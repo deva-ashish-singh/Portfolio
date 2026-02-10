@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deva Ashish Singh | QA & Software Portfolio</title>
+  <meta name="description" content="Deva Ashish Singh – Computer Science Student, Software Testing & QA Enthusiast, Aspiring Software Developer." />
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #020617;
+      --card: #111827;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.15);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: linear-gradient(180deg, #020617, #0f172a);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+
+    /* ---------------- NAVBAR ---------------- */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(2, 6, 23, 0.85);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid #1f2937;
+    }
+
+    nav {
+      max-width: 1200px;
+      margin: auto;
+      padding: 16px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav h1 {
+      font-size: 1.1rem;
+      font-weight: 600;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 22px;
+    }
+
+    nav ul li a {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    nav ul li a:hover { color: var(--accent); }
+
+    /* ---------------- SECTIONS ---------------- */
+    section {
+      max-width: 1200px;
+      margin: auto;
+      padding: 90px 20px;
+    }
+
+    .section-title {
+      font-size: 2rem;
+      margin-bottom: 40px;
+      position: relative;
+    }
+
+    .section-title::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -10px;
+      width: 60px;
+      height: 4px;
+      background: var(--accent);
+      border-radius: 10px;
+    }
+
+    /* ---------------- HERO ---------------- */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 26px;
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      font-weight: 700;
+    }
+
+    .hero span { color: var(--accent); }
+
+    .hero h3 {
+      color: var(--muted);
+      font-weight: 500;
+      max-width: 850px;
+    }
+
+    .hero p {
+      max-width: 850px;
+      color: var(--muted);
+    }
+
+    .cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 10px;
+    }
+
+    .btn {
+      padding: 12px 26px;
+      border-radius: 8px;
+      border: 1px solid var(--accent);
+      font-size: 0.9rem;
+      transition: all 0.3s ease;
+    }
+
+    .btn.primary {
+      background: var(--accent);
+      color: #020617;
+      font-weight: 600;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px rgba(56,189,248,0.25);
+    }
+
+    /* ---------------- GRID & CARDS ---------------- */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 26px;
+    }
+
+    .card {
+      background: linear-gradient(180deg, #020617, #020617) padding-box,
+                  linear-gradient(135deg, transparent, var(--accent)) border-box;
+      border: 1px solid transparent;
+      border-radius: 14px;
+      padding: 26px;
+      transition: all 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.45);
+    }
+
+    .card h4 {
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+
+    .card p, .card li {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    ul { padding-left: 18px; }
+
+    /* ---------------- TIMELINE ---------------- */
+    .timeline {
+      border-left: 3px solid var(--accent);
+      padding-left: 24px;
+    }
+
+    .timeline-item {
+      margin-bottom: 30px;
+    }
+
+    /* ---------------- CONTACT ---------------- */
+    .socials a {
+      font-size: 1.5rem;
+      margin-right: 18px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      color: var(--muted);
+      border-top: 1px solid #1f2937;
+    }
+
+    @media (max-width: 640px) {
+      .hero h2 { font-size: 2.2rem; }
+      nav ul { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header>
+  <nav>
+    <h1>Deva Ashish Singh</h1>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+  <h2>Deva Ashish <span>Singh</span></h2>
+  <h3>Computer Science Student | Software Testing & QA Enthusiast | Aspiring Software Developer</h3>
+  <p>
+    I’m a Computer Science Engineering student with a strong curiosity for how software works behind the scenes and how quality is ensured at every stage of development. I enjoy breaking down problems, designing test scenarios, and building reliable solutions backed by a solid foundation in Data Structures, Object-Oriented Programming, and backend fundamentals. Through hands-on projects, I actively explore real-world QA workflows and software development practices
+  </p>
+  <div class="cta">
+    <a href="#projects" class="btn primary">View Projects</a>
+    <a href="assets/CV/CV.pdf" class="btn" download>Download Resume</a>
+    <a href="#contact" class="btn">Contact Me</a>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about">
+  <h2 class="section-title">About Me</h2>
+  <p>
+    I am a B.Tech Computer Science Engineering student at <strong>Lovely Professional University, Punjab</strong>. I am passionate about software quality assurance, testing methodologies, and backend development. I approach software development and testing with a mindset of precision, structure, and continuous improvement. I believe quality software is built not only by writing code, but by validating it through thoughtful testing, clear documentation, and logical problem-solving. I value clean workflows, attention to detail, and learning from failures. Whether designing test cases, debugging logic, or exploring backend concepts, my goal is to build software that is reliable, maintainable, and user-focused while constantly improving my technical skill set.
+  </p>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="skills">
+  <h2 class="section-title">Skills & Technologies</h2>
+  <div class="grid">
+    <div class="card"><h4>Programming Languages</h4><p>C, Java, Python</p></div>
+    <div class="card"><h4>Web Technologies</h4><p>HTML, CSS</p></div>
+    <div class="card"><h4>Tools & Platforms</h4><p>Selenium, Maven, Bugzilla, Git</p></div>
+    <div class="card"><h4>Databases</h4><p>SQLite, MySQL</p></div>
+    <div class="card"><h4>Core Concepts</h4><p>DSA, OOP, Software Testing Fundamentals, CRUD Operations</p></div>
+    <div class="card"><h4>Soft Skills</h4><p>Problem-Solving, Adaptability, Project Management</p></div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section id="projects">
+  <h2 class="section-title">Projects</h2>
+  <div class="grid">
+    <div class="card">
+      <h4>Test Case Management System</h4>
+      <p>Mini web application to store, execute, and track test cases with focus on real-world QA workflows and test documentation.</p>
+      <p><strong>Tech:</strong> HTML, CSS, JavaScript, Flask/Django/Node.js, SQLite/MySQL</p>
+      <a href="https://github.com/deva-ashish-singh/Test-Case-Management-System" target="_blank">View on GitHub →</a>
+    </div>
+    <div class="card">
+      <h4>Real-Time Parking Slot Allocator</h4>
+      <p>C++ application for real-time parking management using core data structures.</p>
+      <p><strong>Tech:</strong> C++, OOP, Arrays, Linked Lists, Stacks, Queues, Trees</p>
+      <a href="https://github.com/deva-ashish-singh/Real-Time-parking-slot-allocator" target="_blank">View on GitHub →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE ================= -->
+<section id="experience">
+  <h2 class="section-title">Education & Learning</h2>
+  <div class="timeline">
+    <div class="timeline-item">
+      <!-- <h4>Academic Projects & Self-Driven Learning</h4> -->
+      <p><em>Lovely Professional University | 2023 – Present</em></p>
+      <!-- <p>Hands-on experience in software testing fundamentals, DSA, backend basics, and QA tools through structured coursework and independent projects.</p> -->
+      <p><em>D.A.V. Public School | 2022 - 2023</em></p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CERTIFICATIONS ================= -->
+<section id="certifications">
+  <h2 class="section-title">Certifications & Courses</h2>
+  <ul>
+    <li>ISTQB Certified Tester Foundation Level v4.0 – Pursuing</li>
+    <li>Data Structures and Algorithms using C++ – LPU</li>
+    <li>Designing AI Solutions with Streamlined Tools – Infosys</li>
+    <li>Prompt Engineering: ChatGPT, Generative AI & LLM – Infosys</li>
+    <li>Privacy and Security in Online Social Media – NPTEL</li>
+  </ul>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact">
+  <h2 class="section-title">Contact</h2>
+  <p>Email: <a href="mailto:singhdevaashish@gmail.com">singhdevaashish@gmail.com</a></p>
+  <div class="socials">
+    <a href="https://www.linkedin.com/in/deva-ashish-singh/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+    <a href="https://github.com/deva-ashish-singh/" target="_blank"><i class="fa-brands fa-github"></i></a>
+  </div>
+  <p style="margin-top:18px;">
+    <a href="assets/CV/CV.pdf" class="btn primary" download>Download Resume (PDF)</a>
+  </p>
+</section>
+
+<footer>
+  © 2026 Deva Ashish Singh · QA & Software Engineering Portfolio
+</footer>
+
+</body>
+</html>
